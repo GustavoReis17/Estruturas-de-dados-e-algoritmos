@@ -1,0 +1,11 @@
+# Cache do Python (gerado automaticamente ao rodar o código)
+__pycache__/
+*.pyc
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Configurações do PyCharm
+.idea/
+*.iml
