@@ -20,39 +20,46 @@ Estudo estruturas de dados porque elas decidem se um código roda em milissegund
 
 | Pasta | O que tem |
 |-------|-----------|
-| [`Arrays`](Arrays) | Busca binária, busca exponencial, two pointers, sliding window, mapa de frequência e detecção de duplicados com hash |
-| [`Strings`](Strings) | Inversão de string, considerando que strings são imutáveis em Python |
-| [`Hash Map`](Hash%20Map) | Um hash map implementado do zero, com array interno e tratamento de colisões |
-| [`Linked List`](Linked%20List) | Lista duplamente encadeada, inverter lista, achar o meio, detectar ciclo e verificar palíndromo |
-| [`Stack`](Stack) | Pilha com array e com lista encadeada, pilha de mínimo, parênteses válidos e pilha monotônica |
-| [`Heap`](Heap) | Min-Heap representado como array |
-| [`Binary Tree`](Binary%20Tree) | Percursos preorder, inorder e postorder, BFS, DFS e construção da árvore |
-| [`Grafos`](Grafos) | Algoritmo de Dijkstra, clonagem de grafo e grafos direcionados |
-| [`Sorting`](Sorting) | Bubble Sort, Merge Sort (em lista encadeada) e Quick Sort |
-| [`Binários`](Bin%C3%A1rios) | Operações bit a bit com XOR para achar o número que falta |
-| [`Notas de estudo`](Notas%20de%20estudo) | 22 resumos, um por tema, com a ideia central e a complexidade |
+| [`arrays`](arrays) | Busca binária, busca exponencial, two pointers, sliding window, mapa de frequência, detecção de duplicados e interseção de listas (com `dict` e com `set`) |
+| [`strings`](strings) | Inversão de string, considerando que strings são imutáveis em Python |
+| [`hash_map`](hash_map) | Um hash map implementado do zero, com array interno e tratamento de colisões |
+| [`linked_list`](linked_list) | Lista duplamente encadeada, inverter lista, achar o meio, detectar ciclo e verificar palíndromo |
+| [`stack`](stack) | Pilha com array e com lista encadeada, pilha de mínimo, parênteses válidos e pilha monotônica |
+| [`heap`](heap) | Min-Heap representado como array |
+| [`binary_tree`](binary_tree) | Percursos preorder, inorder e postorder, BFS, DFS e construção da árvore |
+| [`graphs`](graphs) | Algoritmo de Dijkstra, clonagem de grafo e grafos direcionados |
+| [`sorting`](sorting) | Bubble Sort, Merge Sort (em lista encadeada) e Quick Sort |
+| [`bit_manipulation`](bit_manipulation) | Operações bit a bit: XOR para achar o número que falta e shift para reduzir um número a zero |
+| [`notas_de_estudo`](notas_de_estudo) | 20 resumos, um por tema, com a ideia central e a complexidade |
+| [`tests`](tests) | Testes automatizados com `pytest` para os destaques e para a ordenação |
 
 ## ⭐ Destaques
 
-| Problema | Técnica | Arquivo |
-|----------|---------|---------|
-| Menor caminho em um grafo com pesos | Dijkstra com fila de prioridade (min-heap) | [`Grafos/Dijkstra.py`](Grafos/Dijkstra.py) |
-| LeetCode 739 · Daily Temperatures | Pilha monotônica guardando índices | [`Stack/DailyTemperatures.py`](Stack/DailyTemperatures.py) |
-| LeetCode 155 · Min Stack | Pilha auxiliar que guarda o mínimo atual | [`Stack/Stack_min.py`](Stack/Stack_min.py) |
-| LeetCode 1436 · Destination City | Grafo direcionado com conjunto de origens | [`Grafos/Grafos Direcionados.py`](Grafos/Grafos%20Direcionados.py) |
-| Clonar um grafo | BFS com dicionário de nós já visitados | [`Grafos/Clone_Graph.py`](Grafos/Clone_Graph.py) |
-| Número que falta em uma sequência | XOR, sem memória extra | [`Binários/Numero_em_falta.py`](Bin%C3%A1rios/Numero_em_falta.py) |
+| Problema | Técnica | Complexidade | Arquivo |
+|----------|---------|--------------|---------|
+| Menor caminho em um grafo com pesos | Dijkstra com fila de prioridade (min-heap) | O((V + E) log V) | [`graphs/dijkstra.py`](graphs/dijkstra.py) |
+| LeetCode 739 · Daily Temperatures | Pilha monotônica guardando índices | O(n) tempo · O(n) espaço | [`stack/daily_temperatures.py`](stack/daily_temperatures.py) |
+| LeetCode 155 · Min Stack | Pilha auxiliar que guarda o mínimo atual | O(1) por operação | [`stack/min_stack.py`](stack/min_stack.py) |
+| LeetCode 1436 · Destination City | Conjunto com as cidades de origem | O(n) tempo · O(n) espaço | [`graphs/destination_city.py`](graphs/destination_city.py) |
+| Clonar um grafo | BFS com dicionário de nós já clonados | O(V + E) | [`graphs/clone_graph.py`](graphs/clone_graph.py) |
+| Número que falta em uma sequência | XOR, sem memória extra | O(n) tempo · O(1) espaço | [`bit_manipulation/missing_number.py`](bit_manipulation/missing_number.py) |
 
 ## ▶️ Como executar
 
 ```bash
 python -m venv .venv
 .venv\Scripts\activate
-pip install rich
-python "Grafos/Dijkstra.py"
+pip install -r requirements.txt
+python graphs/dijkstra.py
 ```
 
-A maioria dos arquivos traz exemplos de teste no final e roda sozinha.
+## ✅ Testes
+
+```bash
+pytest
+```
+
+São 16 testes que verificam os destaques com os exemplos dos enunciados e com casos de borda, como nó inalcançável no Dijkstra, grafo vazio no Clone Graph e mínimo repetido na Min Stack. A ordenação é comparada com o `sorted()` do Python em listas aleatórias.
 
 ## 🛠️ Ferramentas Utilizadas
 

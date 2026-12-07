@@ -9,3 +9,6 @@ venv/
 # Configurações do PyCharm
 .idea/
 *.iml
+
+# Cache do pytest
+.pytest_cache/
