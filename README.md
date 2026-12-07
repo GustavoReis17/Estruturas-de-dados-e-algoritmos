@@ -1,13 +1,13 @@
 <h1 align="center">🧠 Estruturas de Dados e Algoritmos em Python</h1>
 
 <p align="center">
-  Minhas implementações das estruturas de dados e dos algoritmos que mais aparecem em entrevistas técnicas, cada uma com comentários explicando o raciocínio e uma nota de estudo com o resumo do conceito.
+  Minhas implementações das estruturas de dados e dos algoritmos, cada uma com comentários explicando o raciocínio e uma nota de estudo com o resumo do conceito.
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  <img src="https://img.shields.io/badge/Status-Em_Andamento-yellow?style=for-the-badge" alt="Status Em Andamento"/>
+  <img src="https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen?style=for-the-badge" alt="Status Concluído"/>
 </p>
 
 ---
