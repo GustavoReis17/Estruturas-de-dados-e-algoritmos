@@ -1,3 +1,13 @@
+"""
+Merge Sort em lista encadeada (LeetCode 148 · Sort List)
+
+Ordena uma lista encadeada: acha o meio com ponteiros lento e rápido,
+ordena as duas metades recursivamente e depois junta (merge) as duas
+metades já ordenadas.
+
+Complexidade: O(n log n) tempo · O(log n) espaço de recursão.
+"""
+
 from rich import print
 
 

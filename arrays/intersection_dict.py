@@ -1,5 +1,15 @@
+"""
+LeetCode 349 · Intersection of Two Arrays (versão com dicionário)
+
+Dadas duas listas, retorne os números que aparecem nas duas, sem repetição.
+Esta versão marca os números da primeira lista num dicionário e apaga cada
+um assim que o encontra na segunda, para não repetir na resposta.
+
+Complexidade: O(n + m) tempo · O(n) espaço.
+"""
+
 class Solution:
-    def listar_vistos(self, nums1: list[int], nums2: list[int]) -> list[int]:
+    def intersection(self, nums1: list[int], nums2: list[int]) -> list[int]:
         # 'seen' vai funcionar como um bloquinho de notas para a primeira lista.
         seen = {}
         # 'em_comum' é a lista vazia onde vamos guardar a resposta final.
@@ -35,5 +45,5 @@ print("-" * 40)
 lista1 = [1, 1, 2, 3, 3, 4, 7, 9, 12, 13, 13, 11, 13, 13]
 lista2 = [4, 4, 5, 5, 6, 9, 10, 11, 12, 13, 11, 11, 11]
 
-resultado1 = testador.listar_vistos(lista1, lista2)
+resultado1 = testador.intersection(lista1, lista2)
 print(f"Em comum: {resultado1}\n")

@@ -1,4 +1,13 @@
-import time
+"""
+Busca Exponencial
+
+Dada uma lista ORDENADA e um alvo, retorne o índice do alvo ou -1.
+O índice dobra (1, 2, 4, 8...) até passar do alvo, e depois uma busca binária
+procura só dentro do último salto. Os prints mostram cada passo da busca.
+
+Complexidade: O(log i) tempo, onde i é a posição do alvo · O(1) espaço.
+"""
+
 from rich import print
 
 
@@ -23,7 +32,6 @@ def binary_search(nums, n, lo=0, hi=None):
         print(f"Indice Hi = {hi}")
         print(f"Indice Mid = {mid}")
         print("-" * 40)
-        time.sleep(1.3)
 
         # Se achou no meio, encerra a busca.
         if nums[mid] == n:
@@ -43,6 +51,10 @@ def binary_search(nums, n, lo=0, hi=None):
 
 
 def exponential_search(arr, target):
+    # Lista vazia: não tem onde procurar (sem esta checagem, arr[0] quebraria).
+    if not arr:
+        return -1
+
     # Verificamos logo de cara se o alvo é o primeiro item da lista.
     # Se for, já retornamos o índice 0 e encerramos.
     if arr[0] == target:
@@ -66,7 +78,6 @@ def exponential_search(arr, target):
 
         # O segredo da busca exponencial: dobramos o tamanho do salto (1, 2, 4, 8, 16...).
         i *= 2
-        time.sleep(1)
 
     print(f"--- FIM DOS SALTOS ---")
     print(f"O Índice (I) parou em: {i}")
@@ -83,7 +94,8 @@ def exponential_search(arr, target):
     return binary_search(arr, target, i // 2, min(i, n))
 
 
-arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
-target = 10
-result = exponential_search(arr, target)
-print(f"O número {target} está no índice: {result}")
+if __name__ == "__main__":
+    arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+    target = 10
+    result = exponential_search(arr, target)
+    print(f"O número {target} está no índice: {result}")

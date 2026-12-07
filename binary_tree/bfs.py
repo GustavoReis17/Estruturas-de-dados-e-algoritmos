@@ -1,3 +1,12 @@
+"""
+LeetCode 102 · Binary Tree Level Order Traversal
+
+Dada a raiz de uma árvore binária, retorne os valores nível por nível,
+da esquerda para a direita. Usa busca em largura (BFS) com uma fila.
+
+Complexidade: O(n) tempo · O(n) espaço.
+"""
+
 from typing import Optional, List
 import collections
 

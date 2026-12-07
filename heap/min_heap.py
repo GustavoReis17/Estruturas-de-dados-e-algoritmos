@@ -1,3 +1,13 @@
+"""
+Min-Heap
+
+Árvore binária guardada num array em que cada pai é menor ou igual aos filhos,
+então o menor valor está sempre na posição 0. 'insert' sobe o novo valor
+(heapify up) e 'pop_min' tira a raiz e desce o último valor (heapify down).
+
+Complexidade: O(log n) para insert e pop_min · O(n) espaço.
+"""
+
 class MinHeap:
     def __init__(self):
         # A árvore binária será representada como um simples array (lista).

@@ -1,3 +1,14 @@
+"""
+Quick Sort
+
+Ordena a lista no lugar. A partição (esquema de Lomuto) usa o último
+elemento como pivô, joga os menores para a esquerda e os maiores para a
+direita, e depois ordena cada lado recursivamente.
+
+Complexidade: O(n log n) em média e O(n²) no pior caso (lista já ordenada)
+· O(log n) espaço de recursão em média.
+"""
+
 from rich import print
 
 

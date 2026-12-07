@@ -1,3 +1,12 @@
+"""
+LeetCode 206 · Reverse Linked List
+
+Dada a cabeça de uma lista encadeada, inverta a lista e retorne a nova cabeça.
+A inversão é feita no lugar, virando o ponteiro 'next' de cada nó.
+
+Complexidade: O(n) tempo · O(1) espaço.
+"""
+
 from typing import Optional
 
 

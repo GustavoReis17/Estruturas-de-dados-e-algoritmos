@@ -1,3 +1,14 @@
+"""
+Algoritmo de Dijkstra
+
+Dado um grafo com pesos NÃO NEGATIVOS (dicionário de dicionários) e um nó de
+partida, retorne a menor distância até cada nó. Nós inalcançáveis ficam com
+distância infinita. Uma fila de prioridade (min-heap) escolhe sempre o nó
+mais próximo ainda não resolvido.
+
+Complexidade: O((V + E) log V) tempo · O(V) espaço.
+"""
+
 import heapq
 
 

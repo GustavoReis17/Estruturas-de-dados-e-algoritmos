@@ -1,3 +1,13 @@
+"""
+Árvore Binária de Busca e seus percursos
+
+Implementa insert e search numa árvore binária de busca (BST), busca por DFS
+e por BFS, e os três percursos: preorder (raiz, esquerda, direita), inorder
+(esquerda, raiz, direita, que devolve os valores ordenados) e postorder.
+
+Complexidade: O(h) para insert e search, onde h é a altura · O(n) para os percursos.
+"""
+
 from collections import deque
 from rich import print
 

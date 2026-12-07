@@ -1,3 +1,13 @@
+"""
+LeetCode 112 · Path Sum
+
+Dada a raiz de uma árvore binária e um valor 'targetSum', retorne True se
+existir um caminho da raiz até uma folha cuja soma seja igual ao alvo.
+Usa busca em profundidade (DFS) recursiva, subtraindo o valor de cada nó.
+
+Complexidade: O(n) tempo · O(h) espaço de recursão, onde h é a altura.
+"""
+
 from typing import Optional
 
 # Classe padrão que representa cada "caixinha" (nó) da nossa Árvore Binária.

@@ -59,7 +59,9 @@ python graphs/dijkstra.py
 pytest
 ```
 
-São 16 testes que verificam os destaques com os exemplos dos enunciados e com casos de borda, como nó inalcançável no Dijkstra, grafo vazio no Clone Graph e mínimo repetido na Min Stack. A ordenação é comparada com o `sorted()` do Python em listas aleatórias.
+São 32 testes que verificam os destaques e as buscas com os exemplos dos enunciados e com casos de borda, como lista vazia nas buscas binária e exponencial, nó inalcançável no Dijkstra, grafo vazio no Clone Graph e mínimo repetido na Min Stack. A ordenação e as buscas também são comparadas com o `sorted()` e o `index()` do Python em listas aleatórias.
+
+Cada arquivo começa com o enunciado do problema e a complexidade de tempo e espaço da solução.
 
 ## 🛠️ Ferramentas Utilizadas
 

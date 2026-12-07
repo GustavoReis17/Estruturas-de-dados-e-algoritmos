@@ -1,3 +1,13 @@
+"""
+LeetCode 141 · Linked List Cycle
+
+Dada a cabeça de uma lista encadeada, retorne True se ela tiver um ciclo.
+Usa o algoritmo de Floyd: um ponteiro lento (tartaruga) e um rápido (lebre).
+Se houver ciclo, os dois acabam se encontrando.
+
+Complexidade: O(n) tempo · O(1) espaço.
+"""
+
 from typing import Optional
 
 
@@ -10,7 +20,7 @@ class ListNode:
 
 
 class Solution:
-    def temCirculo(self, head: Optional[ListNode]) -> bool:
+    def hasCycle(self, head: Optional[ListNode]) -> bool:
         # Os dois ponteiros começam juntos na linha de largada (o início da lista).
         slow = head  # A tartaruga
         fast = head  # A lebre

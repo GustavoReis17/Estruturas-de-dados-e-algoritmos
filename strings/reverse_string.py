@@ -1,8 +1,18 @@
+"""
+LeetCode 917 · Reverse Only Letters
+
+Dada uma string 's', inverta APENAS as letras: números, espaços e símbolos
+continuam na mesma posição. Exemplo: "a-bC-dEf" -> "f-Ed-Cba".
+Como strings são imutáveis em Python, o texto vira lista para trocar as letras.
+
+Complexidade: O(n) tempo · O(n) espaço.
+"""
+
 from rich import print
 
 
 class Solution:
-    def inverterstring(self, s: str) -> str:
+    def reverseOnlyLetters(self, s: str) -> str:
         # Em Python, strings são "imutáveis" (não dá para trocar uma letra no meio dela).
         # Então, o primeiro passo é converter a string em uma lista de caracteres.
         # Dica: 'list(s)' faria exatamente a mesma coisa de forma um pouco mais direta.
@@ -53,13 +63,13 @@ print("-" * 40)
 
 # Cenário 1: Letras misturadas com um único símbolo
 texto1 = "ab-cd"
-resultado1 = testador.inverterstring(texto1)
+resultado1 = testador.reverseOnlyLetters(texto1)
 print(f"Cenário 1: '{texto1}' -> '{resultado1}'")
 # Esperado: 'dc-ba'
 
 # Cenário 2: Muitos símbolos e números (O verdadeiro teste de estresse)
 texto2 = "a-bC-dEf-ghIj"
-resultado2 = testador.inverterstring(texto2)
+resultado2 = testador.reverseOnlyLetters(texto2)
 print(f"Cenário 2: '{texto2}' -> '{resultado2}'")
 # Esperado: 'j-Ih-gfe-dCbA'
 print("-" * 40)

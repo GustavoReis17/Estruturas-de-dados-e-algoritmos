@@ -1,3 +1,12 @@
+"""
+Busca Binária
+
+Dada uma lista ORDENADA 'nums' e um alvo 'n', retorne o índice do alvo,
+ou -1 se ele não estiver na lista. A cada passo, metade da lista é descartada.
+
+Complexidade: O(log n) tempo · O(1) espaço.
+"""
+
 def binary_search(nums, n):
     # A lista precisa estar ordenada para a busca binária funcionar.
 

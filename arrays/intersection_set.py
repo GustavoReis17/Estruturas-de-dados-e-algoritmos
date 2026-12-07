@@ -1,5 +1,15 @@
+"""
+LeetCode 349 · Intersection of Two Arrays (versão com set)
+
+Dadas duas listas, retorne os números que aparecem nas duas, sem repetição.
+Esta versão converte as listas em conjuntos e usa a interseção (&).
+A ordem do resultado não é garantida.
+
+Complexidade: O(n + m) tempo · O(n + m) espaço.
+"""
+
 class Solution:
-    def listar_vistos(self, nums1: list[int], nums2: list[int]) -> list[int]:
+    def intersection(self, nums1: list[int], nums2: list[int]) -> list[int]:
         # A função set() converte a lista em um "conjunto".
         # A principal mágica do set é que ele não aceita valores repetidos.
         # Então, se nums1 for [1, 1, 2], set1 vira apenas {1, 2}.
@@ -22,5 +32,5 @@ print("-" * 40)
 lista1 = [1, 1, 2, 3, 3, 4, 7, 9, 12, 13, 13, 11, 13, 13]
 lista2 = [4, 4, 5, 5, 6, 9, 10, 11, 12, 13, 11, 11, 11]
 
-resultado1 = testador.listar_vistos(lista1, lista2)
+resultado1 = testador.intersection(lista1, lista2)
 print(f"Em comum: {resultado1}\n")

@@ -1,3 +1,13 @@
+"""
+Pilha com array de tamanho fixo
+
+Pilha (LIFO: o último a entrar é o primeiro a sair) com push, pop, peek e size.
+A memória é reservada de uma vez (1000 posições por padrão) e um ponteiro marca
+o topo. Lança IndexError ao empilhar numa pilha cheia ou desempilhar uma vazia.
+
+Complexidade: O(1) por operação · O(max_length) espaço.
+"""
+
 class Stack:
     def __init__(self, max_length=1000):
         # Pré-aloca a memória toda de uma vez criando uma lista com 1000 zeros.

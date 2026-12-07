@@ -1,3 +1,13 @@
+"""
+LeetCode 268 · Missing Number
+
+Dada uma lista com n números distintos do intervalo 0..n, retorne o único
+número que falta. Usa XOR: x ^ x = 0, então ao aplicar XOR em todos os
+índices e em todos os valores, só sobra o número que falta.
+
+Complexidade: O(n) tempo · O(1) espaço.
+"""
+
 class Solution:
     def missingNumber(self, nums: list[int]) -> int:
         # A variável 'x' vai ser o nosso acumulador. Começamos com 0.

@@ -1,3 +1,12 @@
+"""
+Mapa de Frequência
+
+Dada uma string 's', retorne um dicionário com quantas vezes cada caractere aparece.
+Exemplo: "BANANA" -> {'B': 1, 'A': 3, 'N': 2}.
+
+Complexidade: O(n) tempo · O(k) espaço, onde k é o número de caracteres diferentes.
+"""
+
 def frequency_map(s: str) -> dict:
     # Dicionário vazio onde vamos guardar a contagem de cada letra.
     freq = {}

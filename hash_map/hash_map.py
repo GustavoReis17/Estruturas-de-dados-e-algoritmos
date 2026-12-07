@@ -1,3 +1,14 @@
+"""
+Hash Map implementado do zero
+
+Estrutura chave-valor com put, get e remove. A função hash escolhe um dos
+"baldes" (buckets), e as colisões são resolvidas guardando vários pares
+no mesmo balde (encadeamento separado).
+
+Complexidade: O(1) por operação em média · O(n) no pior caso,
+quando muitas chaves caem no mesmo balde.
+"""
+
 class HashMap:
     def __init__(self, size=100) -> None:
         # Define o tamanho inicial do nosso array principal.

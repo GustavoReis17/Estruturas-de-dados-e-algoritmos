@@ -1,3 +1,13 @@
+"""
+LeetCode 234 · Palindrome Linked List
+
+Dada a cabeça de uma lista encadeada, retorne True se os valores formarem
+um palíndromo (iguais lidos de frente para trás e de trás para frente).
+Esta versão copia os valores para uma lista e compara com a lista invertida.
+
+Complexidade: O(n) tempo · O(n) espaço.
+"""
+
 from typing import Optional
 
 # Nossa velha conhecida caixinha da Lista Encadeada.
@@ -7,7 +17,7 @@ class ListNode:
         self.next = next
 
 class Solution:
-    def Palindromo(self, head: Optional['ListNode']) -> bool:
+    def isPalindrome(self, head: Optional['ListNode']) -> bool:
         # Criamos uma lista normal do Python para nos ajudar.
         # O problema da Lista Encadeada é que não conseguimos olhar para trás.
         # Então, vamos copiar os valores dela para essa lista comum.
@@ -42,8 +52,8 @@ if __name__ == "__main__":
 
     # Teste 1: É igual de frente pra trás e de trás pra frente.
     lista_valida = criar_lista([1, 2, 2, 1])
-    print("Teste 1 [1, 2, 2, 1]:", solucao.Palindromo(lista_valida)) # Retorna True
+    print("Teste 1 [1, 2, 2, 1]:", solucao.isPalindrome(lista_valida)) # Retorna True
 
     # Teste 2: O 3 quebra o padrão.
     lista_invalida = criar_lista([1, 2, 3, 1])
-    print("Teste 2 [1, 2, 3, 1]:", solucao.Palindromo(lista_invalida)) # Retorna False
+    print("Teste 2 [1, 2, 3, 1]:", solucao.isPalindrome(lista_invalida)) # Retorna False

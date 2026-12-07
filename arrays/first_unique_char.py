@@ -1,5 +1,14 @@
+"""
+LeetCode 387 · First Unique Character in a String
+
+Dada uma string 's', retorne o índice do primeiro caractere que aparece
+uma única vez. Se nenhum caractere for único, retorne -1.
+
+Complexidade: O(n) tempo · O(k) espaço, onde k é o número de caracteres diferentes.
+"""
+
 class Solution:
-    def firstuniqchar(self, s: str) -> int:
+    def firstUniqChar(self, s: str) -> int:
         # Dicionário que vai guardar as informações de cada letra.
         d = {}
 
@@ -40,9 +49,9 @@ testador = Solution()
 
 print("-" * 40)
 palavra1 = "leetcode"
-resultado1 = testador.firstuniqchar(palavra1)
+resultado1 = testador.firstUniqChar(palavra1)
 print(f"Cenário 1 ('{palavra1}'): Índice {resultado1}")
 
 palavra2 = "loveleetcode"
-resultado2 = testador.firstuniqchar(palavra2)
+resultado2 = testador.firstUniqChar(palavra2)
 print(f"Cenário 2 ('{palavra2}'): Índice {resultado2}")

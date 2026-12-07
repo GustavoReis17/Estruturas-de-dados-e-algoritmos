@@ -1,3 +1,12 @@
+"""
+Pilha com lista encadeada
+
+Pilha (LIFO) com push, pop, peek e size, onde o topo é o primeiro nó da lista.
+Diferente da versão com array, não tem limite de tamanho.
+
+Complexidade: O(1) por operação · O(n) espaço.
+"""
+
 # Nossa clássica "caixinha" da Lista Encadeada
 class Node:
     def __init__(self, value=None):

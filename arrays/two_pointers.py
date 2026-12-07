@@ -1,5 +1,15 @@
-class Solucao:
-    def reverter_palavras(self, s):
+"""
+LeetCode 557 · Reverse Words in a String III
+
+Dada uma frase 's', inverta as letras de cada palavra, mantendo a ordem
+das palavras e os espaços. Exemplo: "the sky" -> "eht yks".
+Dois ponteiros marcam o início e o fim de cada palavra.
+
+Complexidade: O(n) tempo · O(n) espaço.
+"""
+
+class Solution:
+    def reverseWords(self, s):
         res = ''
 
         # 'l' (left) marca onde a palavra começa.
@@ -30,5 +40,5 @@ class Solucao:
         return res
 
 
-sol = Solucao()
-print(sol.reverter_palavras("ola mundo do bem sssss"))
+sol = Solution()
+print(sol.reverseWords("ola mundo do bem sssss"))

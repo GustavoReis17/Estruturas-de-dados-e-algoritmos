@@ -1,5 +1,15 @@
+"""
+LeetCode 3090 · Maximum Length Substring With At Most Two Occurrences
+
+Dada uma string 's', retorne o tamanho da maior substring em que cada
+caractere aparece NO MÁXIMO DUAS vezes. A janela cresce pela direita e,
+quando uma letra chega a 3 ocorrências, encolhe pela esquerda.
+
+Complexidade: O(n) tempo · O(k) espaço, onde k é o número de caracteres diferentes.
+"""
+
 class Solution:
-    def maxsubstring(self, s: str) -> int:
+    def maximumLengthSubstring(self, s: str) -> int:
         # Proteção inicial: se a palavra for vazia, não tem o que procurar.
         if len(s) == 0:
             return 0
@@ -45,6 +55,6 @@ class Solution:
 
 
 sol = Solution()
-print(sol.maxsubstring("eceba"))
-print(sol.maxsubstring("abbbac"))
-print(sol.maxsubstring("aaaaa"))
+print(sol.maximumLengthSubstring("eceba"))
+print(sol.maximumLengthSubstring("abbbac"))
+print(sol.maximumLengthSubstring("aaaaa"))

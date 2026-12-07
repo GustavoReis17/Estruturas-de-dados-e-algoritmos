@@ -1,3 +1,13 @@
+"""
+LeetCode 876 · Middle of the Linked List
+
+Dada a cabeça de uma lista encadeada, retorne o nó do meio. Se a lista
+tiver tamanho par, retorne o segundo dos dois nós do meio. Um ponteiro
+anda de dois em dois enquanto o outro anda de um em um.
+
+Complexidade: O(n) tempo · O(1) espaço.
+"""
+
 from typing import Optional
 
 

@@ -1,3 +1,13 @@
+"""
+Lista Duplamente Encadeada
+
+Cada nó aponta para o próximo (next) e para o anterior (prev), e a lista
+guarda o primeiro (head) e o último (tail). Permite inserir e remover
+tanto no início quanto no fim.
+
+Complexidade: O(1) para cada inserção ou remoção nas pontas.
+"""
+
 # A caixinha da Lista Duplamente Encadeada.
 # Agora ela conhece quem está na frente (next) e quem está atrás (prev).
 class Node:

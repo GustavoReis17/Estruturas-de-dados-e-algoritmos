@@ -1,3 +1,13 @@
+"""
+Bubble Sort
+
+Ordena a lista comparando vizinhos e trocando os que estão fora de ordem.
+A cada passada, o maior valor que falta "borbulha" até o fim da lista.
+Os prints mostram a lista depois de cada passada.
+
+Complexidade: O(n²) tempo · O(1) espaço.
+"""
+
 from rich import print
 
 
