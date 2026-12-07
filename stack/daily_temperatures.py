@@ -1,9 +1,11 @@
 """
-739. Temperaturas Diárias (Daily Temperatures)
+LeetCode 739 · Daily Temperatures (Temperaturas Diárias)
 
 Dada uma lista de inteiros 'temperatures' que representa as temperaturas diárias,
 retorne uma lista 'answer' onde 'answer[i]' é o número de dias que você precisa
 esperar após o i-ésimo dia para ter uma temperatura mais quente.
+
+Complexidade: O(n) tempo · O(n) espaço (cada dia entra e sai da pilha uma vez só).
 """
 
 from typing import List

@@ -1,11 +1,13 @@
 """
-496. Próximo Elemento Maior I (Next Greater Element I)
+LeetCode 496 · Next Greater Element I (Próximo Elemento Maior)
 
 Você recebe dois arrays de números inteiros únicos, 'nums1' e 'nums2', onde
 'nums1' é um subconjunto de 'nums2'.
 
 Para cada número em 'nums1', encontre esse mesmo número em 'nums2' e retorne o
 PRÓXIMO NÚMERO MAIOR que aparece à direita dele.
+
+Complexidade: O(n + m) tempo · O(m) espaço (pilha monotônica sobre nums2 e um dicionário com as respostas).
 """
 
 from typing import List

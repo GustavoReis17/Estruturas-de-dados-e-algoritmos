@@ -1,10 +1,10 @@
 """
-133. Gráfico de clonagem
+LeetCode 133 · Clone Graph (Clonar Grafo)
 
 Dada uma referência de um nó em um grafo não direcionado e conectado.
 Retorna uma cópia profunda (clone) do grafo.
 
-Cada nó no gráfico contém um valor (int) e uma lista (List[Node]) de seus vizinhos.
+Cada nó no grafo contém um valor (int) e uma lista (List[Node]) de seus vizinhos.
 
 Formato do caso de teste:
 Para simplificar, o valor de cada nó é o mesmo que seu índice (indexado a partir de 1).
@@ -16,6 +16,8 @@ Cada lista descreve o conjunto de vizinhos de um nó no grafo.
 
 O nó fornecido será sempre o primeiro nó com val = 1.
 Você deve retornar a cópia do nó fornecido como uma referência ao grafo clonado.
+
+Complexidade: O(V + E) tempo · O(V) espaço (fila da BFS e dicionário com os clones).
 """
 
 from typing import Optional

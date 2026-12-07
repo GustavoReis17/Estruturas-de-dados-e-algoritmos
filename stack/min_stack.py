@@ -1,8 +1,10 @@
 """
-155. Pilha Mínima (Min Stack)
+LeetCode 155 · Min Stack (Pilha Mínima)
 
 Projete uma pilha que suporte as operações de push (empilhar), pop (desempilhar),
 top (espiar o topo) e que consiga recuperar o menor elemento da pilha em tempo constante.
+
+Complexidade: O(1) por operação · O(n) espaço (uma pilha auxiliar guarda o mínimo de cada momento).
 """
 
 class MinStack:

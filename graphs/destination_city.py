@@ -1,11 +1,13 @@
 """
-1436. Cidade de Destino (Destination City)
+LeetCode 1436 · Destination City (Cidade de Destino)
 
 Você recebe um array 'paths' (caminhos), onde paths[i] = [cidadeA, cidadeB]
 significa que existe um caminho direto indo da cidadeA para a cidadeB.
 
 Retorne a cidade de destino, ou seja, a cidade que NÃO tem nenhum caminho
 saindo dela para outra cidade.
+
+Complexidade: O(n) tempo · O(n) espaço (conjunto com as cidades de origem).
 """
 
 class Solution:

@@ -1,8 +1,10 @@
 """
-20. Parênteses Válidos (Valid Parentheses)
+LeetCode 20 · Valid Parentheses (Parênteses Válidos)
 
 Dada uma string 's' contendo apenas os caracteres '(', ')', '{', '}', '[' e ']',
 determine se a string de entrada é válida.
+
+Complexidade: O(n) tempo · O(n) espaço (a pilha guarda os símbolos ainda abertos).
 """
 
 class Solution:

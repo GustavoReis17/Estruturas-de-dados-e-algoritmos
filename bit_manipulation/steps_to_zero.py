@@ -1,10 +1,15 @@
 """
-ENUNCIADO:
-Número de Passos para Reduzir um Número a Zero.
+LeetCode 1342 · Number of Steps to Reduce a Number to Zero
+(Número de Passos para Reduzir um Número a Zero)
+
 Dado um número inteiro 'num', devolva o número de passos necessários para o reduzir a zero.
 Regra de cada passo:
 - Se o número atual for par, você tem que o dividir por 2.
 - Caso contrário (se for ímpar), você tem que lhe subtrair 1.
+
+Há duas versões: com % e // e com operações bit a bit (& e >>).
+
+Complexidade: O(log num) tempo · O(1) espaço.
 """
 
 
